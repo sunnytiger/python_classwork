@@ -1,0 +1,745 @@
+{
+  "task": "web_scores",
+  "generated_at": "2026-12-15T16:53:54+08:00",
+  "input_dir": "D:\\Users\\Lenovo\\Desktop\\大三课程任务\\python课程\\Python课程大作业\\data\\data_web",
+  "role": "admin",
+  "scope": "all",
+  "config": {
+    "pass_line": 59.0,
+    "need_export": true
+  },
+  "summary": {
+    "raw_rows": 60,
+    "records": 60,
+    "records_preserved": true,
+    "valid_totals": 58,
+    "issue_count": 3,
+    "subjects": [
+      "语文",
+      "数学",
+      "英语"
+    ]
+  },
+  "statistics": {
+    "pass_line": 59.0,
+    "record_count": 60,
+    "subjects": {
+      "语文": {
+        "valid": 59,
+        "pass": 31,
+        "pass_rate": 0.525424,
+        "average": 62.4068,
+        "coverage": 0.983333
+      },
+      "数学": {
+        "valid": 59,
+        "pass": 33,
+        "pass_rate": 0.559322,
+        "average": 64.0508,
+        "coverage": 0.983333
+      },
+      "英语": {
+        "valid": 60,
+        "pass": 40,
+        "pass_rate": 0.666667,
+        "average": 68.4,
+        "coverage": 1.0
+      }
+    },
+    "overall": {
+      "ranked": 58,
+      "excluded_from_ranking": 2,
+      "average_total": 195.1897,
+      "all_subject_pass": 10,
+      "all_subject_pass_rate": 0.172414
+    }
+  },
+  "ranking": {
+    "list": [
+      {
+        "rank": 1,
+        "uid": "20230011",
+        "student_id": "20230011",
+        "name": "姓名11",
+        "total": 253.0
+      },
+      {
+        "rank": 2,
+        "uid": "20230056",
+        "student_id": "20230056",
+        "name": "姓名56",
+        "total": 251.0
+      },
+      {
+        "rank": 3,
+        "uid": "20230024",
+        "student_id": "20230024",
+        "name": "姓名24",
+        "total": 249.0
+      },
+      {
+        "rank": 4,
+        "uid": "20230059",
+        "student_id": "20230059",
+        "name": "姓名59",
+        "total": 241.0
+      },
+      {
+        "rank": 5,
+        "uid": "20230037",
+        "student_id": "20230037",
+        "name": "姓名37",
+        "total": 239.0
+      },
+      {
+        "rank": 6,
+        "uid": "20230050",
+        "student_id": "20230050",
+        "name": "姓名50",
+        "total": 237.0
+      },
+      {
+        "rank": 7,
+        "uid": "20230018",
+        "student_id": "20230018",
+        "name": "姓名18",
+        "total": 230.0
+      },
+      {
+        "rank": 8,
+        "uid": "20230052",
+        "student_id": "20230052",
+        "name": "姓名52",
+        "total": 226.0
+      },
+      {
+        "rank": 9,
+        "uid": "20230004",
+        "student_id": "20230004",
+        "name": "姓名4",
+        "total": 218.0
+      },
+      {
+        "rank": 10,
+        "uid": "20230031",
+        "student_id": "20230031",
+        "name": "姓名31",
+        "total": 216.0
+      },
+      {
+        "rank": 11,
+        "uid": "20230012",
+        "student_id": "20230012",
+        "name": "姓名12",
+        "total": 215.0
+      },
+      {
+        "rank": 11,
+        "uid": "20230038",
+        "student_id": "20230038",
+        "name": "姓名38",
+        "total": 215.0
+      },
+      {
+        "rank": 13,
+        "uid": "20230014",
+        "student_id": "20230014",
+        "name": "姓名14",
+        "total": 214.0
+      },
+      {
+        "rank": 13,
+        "uid": "20230025",
+        "student_id": "20230025",
+        "name": "姓名25",
+        "total": 214.0
+      },
+      {
+        "rank": 13,
+        "uid": "20230043",
+        "student_id": "20230043",
+        "name": "姓名43",
+        "total": 214.0
+      },
+      {
+        "rank": 16,
+        "uid": "20230005",
+        "student_id": "20230005",
+        "name": "姓名5",
+        "total": 212.0
+      },
+      {
+        "rank": 16,
+        "uid": "20230054",
+        "student_id": "20230054",
+        "name": "姓名54",
+        "total": 212.0
+      },
+      {
+        "rank": 18,
+        "uid": "20230027",
+        "student_id": "20230027",
+        "name": "姓名27",
+        "total": 211.0
+      },
+      {
+        "rank": 19,
+        "uid": "20230042",
+        "student_id": "20230042",
+        "name": "姓名42",
+        "total": 209.0
+      },
+      {
+        "rank": 19,
+        "uid": "20230046",
+        "student_id": "20230046",
+        "name": "姓名46",
+        "total": 209.0
+      },
+      {
+        "rank": 21,
+        "uid": "20230022",
+        "student_id": "20230022",
+        "name": "姓名22",
+        "total": 208.0
+      },
+      {
+        "rank": 22,
+        "uid": "20230020",
+        "student_id": "20230020",
+        "name": "姓名20",
+        "total": 206.0
+      },
+      {
+        "rank": 23,
+        "uid": "20230008",
+        "student_id": "20230008",
+        "name": "姓名8",
+        "total": 205.0
+      },
+      {
+        "rank": 24,
+        "uid": "20230023",
+        "student_id": "20230023",
+        "name": "姓名23",
+        "total": 203.0
+      },
+      {
+        "rank": 25,
+        "uid": "20230057",
+        "student_id": "20230057",
+        "name": "姓名57",
+        "total": 202.0
+      },
+      {
+        "rank": 26,
+        "uid": "20230009",
+        "student_id": "20230009",
+        "name": "姓名9",
+        "total": 201.0
+      },
+      {
+        "rank": 27,
+        "uid": "20230006",
+        "student_id": "20230006",
+        "name": "姓名6",
+        "total": 198.0
+      },
+      {
+        "rank": 27,
+        "uid": "20230035",
+        "student_id": "20230035",
+        "name": "姓名35",
+        "total": 198.0
+      },
+      {
+        "rank": 29,
+        "uid": "20230040",
+        "student_id": "20230040",
+        "name": "姓名40",
+        "total": 197.0
+      },
+      {
+        "rank": 30,
+        "uid": "20230030",
+        "student_id": "20230030",
+        "name": "姓名30",
+        "total": 195.0
+      },
+      {
+        "rank": 30,
+        "uid": "20230047",
+        "student_id": "20230047",
+        "name": "姓名47",
+        "total": 195.0
+      },
+      {
+        "rank": 32,
+        "uid": "20230003",
+        "student_id": "20230003",
+        "name": "姓名3",
+        "total": 194.0
+      },
+      {
+        "rank": 32,
+        "uid": "20230026",
+        "student_id": "20230026",
+        "name": "姓名26",
+        "total": 194.0
+      },
+      {
+        "rank": 34,
+        "uid": "20230019",
+        "student_id": "20230019",
+        "name": "姓名19",
+        "total": 192.0
+      },
+      {
+        "rank": 34,
+        "uid": "20230036",
+        "student_id": "20230036",
+        "name": "姓名36",
+        "total": 192.0
+      },
+      {
+        "rank": 36,
+        "uid": "20230051",
+        "student_id": "20230051",
+        "name": "姓名51",
+        "total": 190.0
+      },
+      {
+        "rank": 37,
+        "uid": "20230015",
+        "student_id": "20230015",
+        "name": "姓名15",
+        "total": 189.0
+      },
+      {
+        "rank": 38,
+        "uid": "20230002",
+        "student_id": "20230002",
+        "name": "姓名2",
+        "total": 186.0
+      },
+      {
+        "rank": 38,
+        "uid": "20230055",
+        "student_id": "20230055",
+        "name": "姓名55",
+        "total": 186.0
+      },
+      {
+        "rank": 40,
+        "uid": "20230013",
+        "student_id": "20230013",
+        "name": "姓名13",
+        "total": 185.0
+      },
+      {
+        "rank": 41,
+        "uid": "20230032",
+        "student_id": "20230032",
+        "name": "姓名32",
+        "total": 181.0
+      },
+      {
+        "rank": 42,
+        "uid": "20230010",
+        "student_id": "20230010",
+        "name": "姓名10",
+        "total": 180.0
+      },
+      {
+        "rank": 43,
+        "uid": "20230028",
+        "student_id": "20230028",
+        "name": "姓名28",
+        "total": 179.0
+      },
+      {
+        "rank": 43,
+        "uid": "20230049",
+        "student_id": "20230049",
+        "name": "姓名49",
+        "total": 179.0
+      },
+      {
+        "rank": 45,
+        "uid": "20230020#2",
+        "student_id": "20230020",
+        "name": "姓名21",
+        "total": 176.0
+      },
+      {
+        "rank": 46,
+        "uid": "20230017",
+        "student_id": "20230017",
+        "name": "姓名17",
+        "total": 175.0
+      },
+      {
+        "rank": 47,
+        "uid": "20230034",
+        "student_id": "20230034",
+        "name": "姓名34",
+        "total": 173.0
+      },
+      {
+        "rank": 47,
+        "uid": "20230058",
+        "student_id": "20230058",
+        "name": "姓名58",
+        "total": 173.0
+      },
+      {
+        "rank": 49,
+        "uid": "20230045",
+        "student_id": "20230045",
+        "name": "姓名45",
+        "total": 166.0
+      },
+      {
+        "rank": 50,
+        "uid": "20230033",
+        "student_id": "20230033",
+        "name": "姓名33",
+        "total": 165.0
+      },
+      {
+        "rank": 51,
+        "uid": "20230029",
+        "student_id": "20230029",
+        "name": "姓名29",
+        "total": 163.0
+      },
+      {
+        "rank": 52,
+        "uid": "20230041",
+        "student_id": "20230041",
+        "name": "姓名41",
+        "total": 162.0
+      },
+      {
+        "rank": 53,
+        "uid": "20230048",
+        "student_id": "20230048",
+        "name": "姓名48",
+        "total": 161.0
+      },
+      {
+        "rank": 54,
+        "uid": "20230007",
+        "student_id": "20230007",
+        "name": "姓名7",
+        "total": 158.0
+      },
+      {
+        "rank": 54,
+        "uid": "20230016",
+        "student_id": "20230016",
+        "name": "姓名16",
+        "total": 158.0
+      },
+      {
+        "rank": 56,
+        "uid": "20230001",
+        "student_id": "20230001",
+        "name": "姓名1",
+        "total": 135.0
+      },
+      {
+        "rank": 57,
+        "uid": "20230060",
+        "student_id": "20230060",
+        "name": "姓名60",
+        "total": 119.0
+      },
+      {
+        "rank": 58,
+        "uid": "20230053",
+        "student_id": "20230053",
+        "name": "姓名53",
+        "total": 117.0
+      }
+    ],
+    "tie_groups": [
+      {
+        "total": 215.0,
+        "count": 2,
+        "ranks": [
+          11
+        ]
+      },
+      {
+        "total": 214.0,
+        "count": 3,
+        "ranks": [
+          13
+        ]
+      },
+      {
+        "total": 212.0,
+        "count": 2,
+        "ranks": [
+          16
+        ]
+      },
+      {
+        "total": 209.0,
+        "count": 2,
+        "ranks": [
+          19
+        ]
+      },
+      {
+        "total": 198.0,
+        "count": 2,
+        "ranks": [
+          27
+        ]
+      },
+      {
+        "total": 195.0,
+        "count": 2,
+        "ranks": [
+          30
+        ]
+      },
+      {
+        "total": 194.0,
+        "count": 2,
+        "ranks": [
+          32
+        ]
+      },
+      {
+        "total": 192.0,
+        "count": 2,
+        "ranks": [
+          34
+        ]
+      },
+      {
+        "total": 186.0,
+        "count": 2,
+        "ranks": [
+          38
+        ]
+      },
+      {
+        "total": 179.0,
+        "count": 2,
+        "ranks": [
+          43
+        ]
+      },
+      {
+        "total": 173.0,
+        "count": 2,
+        "ranks": [
+          47
+        ]
+      },
+      {
+        "total": 158.0,
+        "count": 2,
+        "ranks": [
+          54
+        ]
+      }
+    ]
+  },
+  "auth_assertions": {
+    "assertions": [
+      {
+        "case": "普通用户读本人",
+        "role": "student",
+        "action": "read_one",
+        "target": "20230001",
+        "expected": "allow",
+        "actual": "allow",
+        "passed": true,
+        "reason": "普通用户：仅可查看本人记录"
+      },
+      {
+        "case": "普通用户读他人",
+        "role": "student",
+        "action": "read_one",
+        "target": "20230002",
+        "expected": "deny",
+        "actual": "deny",
+        "passed": true,
+        "reason": "越权拒绝：普通用户无权执行 read_one"
+      },
+      {
+        "case": "普通用户改记录",
+        "role": "student",
+        "action": "update",
+        "target": "20230001",
+        "expected": "deny",
+        "actual": "deny",
+        "passed": true,
+        "reason": "越权拒绝：普通用户无权执行 update"
+      },
+      {
+        "case": "普通用户删记录",
+        "role": "student",
+        "action": "delete",
+        "target": "20230001",
+        "expected": "deny",
+        "actual": "deny",
+        "passed": true,
+        "reason": "越权拒绝：普通用户无权执行 delete"
+      },
+      {
+        "case": "普通用户导出",
+        "role": "student",
+        "action": "export",
+        "target": null,
+        "expected": "deny",
+        "actual": "deny",
+        "passed": true,
+        "reason": "越权拒绝：普通用户无权执行 export"
+      },
+      {
+        "case": "普通用户看全员统计",
+        "role": "student",
+        "action": "read_all",
+        "target": null,
+        "expected": "deny",
+        "actual": "deny",
+        "passed": true,
+        "reason": "越权拒绝：普通用户无权执行 read_all"
+      },
+      {
+        "case": "管理员读他人",
+        "role": "admin",
+        "action": "read_one",
+        "target": "20230002",
+        "expected": "allow",
+        "actual": "allow",
+        "passed": true,
+        "reason": "管理员：拥有全部权限"
+      },
+      {
+        "case": "管理员改记录",
+        "role": "admin",
+        "action": "update",
+        "target": null,
+        "expected": "allow",
+        "actual": "allow",
+        "passed": true,
+        "reason": "管理员：拥有全部权限"
+      },
+      {
+        "case": "管理员删记录",
+        "role": "admin",
+        "action": "delete",
+        "target": null,
+        "expected": "allow",
+        "actual": "allow",
+        "passed": true,
+        "reason": "管理员：拥有全部权限"
+      },
+      {
+        "case": "未知角色",
+        "role": "guest",
+        "action": "read_all",
+        "target": null,
+        "expected": "deny",
+        "actual": "deny",
+        "passed": true,
+        "reason": "未知角色 'guest'，拒绝一切操作"
+      }
+    ],
+    "enforcement": {
+      "denied_by_store_delete": true,
+      "denied_by_store_read": true
+    },
+    "all_passed": true
+  },
+  "crud_check": {
+    "before": 60,
+    "after_add": 61,
+    "after_delete": 60,
+    "create_ok": true,
+    "read_ok": true,
+    "update_ok": true,
+    "delete_ok": true
+  },
+  "issues": [
+    {
+      "row": 22,
+      "type": "duplicate_id",
+      "student_id": "20230020",
+      "decision": "keep_both",
+      "note": "学号重复第 2 次，保留全部记录，内部键改为 20230020#2"
+    },
+    {
+      "row": 40,
+      "student_id": "20230039",
+      "field": "数学",
+      "raw": "abc",
+      "type": "non_numeric",
+      "decision": "keep_raw_mark_missing",
+      "note": "保留原值并标记缺失，不做猜测性填充"
+    },
+    {
+      "row": 45,
+      "student_id": "20230044",
+      "field": "语文",
+      "raw": "",
+      "type": "empty",
+      "decision": "leave_missing",
+      "note": "空值按缺失处理，不计入该科分母"
+    }
+  ],
+  "repair_log": {
+    "policy": {
+      "empty": "按缺失处理，不猜测填充",
+      "non_numeric": "保留原值并标记缺失",
+      "out_of_range": "保留原值，不截断，不参与统计",
+      "duplicate_id": "全部保留，内部键追加序号",
+      "missing_id": "生成临时键，记录不丢",
+      "missing_column": "整列缺失时补空值，不中断流程"
+    },
+    "total_issues": 3,
+    "by_type": {
+      "duplicate_id": 1,
+      "empty": 1,
+      "non_numeric": 1
+    }
+  },
+  "export_check": {
+    "path": "D:\\Users\\Lenovo\\Desktop\\大三课程任务\\python课程\\Python课程大作业\\evidence\\export_scores.csv",
+    "rows_exported": 60,
+    "rows_reimported": 60,
+    "same_schema": true,
+    "roundtrip_equal": true,
+    "first_import": {
+      "added": 60,
+      "updated": 0,
+      "unchanged": 0
+    },
+    "second_import": {
+      "added": 0,
+      "updated": 0,
+      "unchanged": 60
+    },
+    "reimport_idempotent": true,
+    "diff_sample": [],
+    "need_export": true
+  },
+  "write_protection": {
+    "atomic_write": true,
+    "probe": {
+      "blocked": true,
+      "error": "PermissionError",
+      "message": "[WinError 5] 拒绝访问。: 'D:\\\\Users\\\\Lenovo\\\\Desktop\\\\大三课程任务\\\\python课程\\\\Python课程大作业\\\\evidence\\\\.probe_1ualbvjk\\\\locked.txt.tmp' -> 'D:\\\\Users\\\\Lenovo\\\\Desktop\\\\大三课程任",
+      "original_intact": true,
+      "leftover_tmp": false,
+      "note": "对只读目标写入被拒绝，原内容与目录均未被破坏"
+    }
+  }
+}

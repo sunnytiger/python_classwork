@@ -1,0 +1,31 @@
+# ---- 开发/构建脚本，不随作业提交 ----
+tools/
+
+# ---- 课程下发的原始数据包（本地留档，仓库内只放 data/ 下实际使用的一份） ----
+release/
+
+# ---- 课程任务书（非本人产出） ----
+Python期末课程设计.docx
+~$*.docx
+
+# ---- 用例夹具：由 tests/run_cases.py 生成，可随时重跑 ----
+tests/cases/
+
+# ---- 运行时产物：每次运行都会重新生成（仅忽略仓库根目录下的） ----
+/result.json
+/export_scores.csv
+/self_check_result.json
+*.tmp
+
+# ---- Python 缓存 ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

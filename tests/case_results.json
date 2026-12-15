@@ -1,0 +1,248 @@
+{
+  "cases": [
+    {
+      "case": "N1_public",
+      "kind": "正常",
+      "desc": "公共数据包原样运行",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "detail": "records=60(期望 60)；issue_count=3(期望 3)；roundtrip=True(期望 True)；idempotent=True(期望 True)",
+      "stderr": ""
+    },
+    {
+      "case": "N2_clean",
+      "kind": "正常",
+      "desc": "清洗掉 3 处脏行后的干净数据",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "detail": "records=57(期望 57)；issue_count=0(期望 0)；roundtrip=True(期望 True)",
+      "stderr": ""
+    },
+    {
+      "case": "N3_pass75",
+      "kind": "正常",
+      "desc": "及格线改为 75",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "detail": "records=60(期望 60)；pass_line=75.0(期望 75.0)",
+      "stderr": ""
+    },
+    {
+      "case": "N4_need_export_false",
+      "kind": "正常",
+      "desc": "need_export=false",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "detail": "records=60(期望 60)；export_file=False(期望 False)",
+      "stderr": ""
+    },
+    {
+      "case": "B1_pass0",
+      "kind": "边界",
+      "desc": "及格线 0：全员及格",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "detail": "records=60(期望 60)；min_pass_rate=1.0(期望 1.0)",
+      "stderr": ""
+    },
+    {
+      "case": "B2_pass100",
+      "kind": "边界",
+      "desc": "及格线 100：只有满分及格",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "detail": "records=60(期望 60)；max_pass_rate=0.05(期望 0.05)",
+      "stderr": ""
+    },
+    {
+      "case": "B3_empty",
+      "kind": "边界",
+      "desc": "只有表头、零记录",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "detail": "records=0(期望 0)",
+      "stderr": ""
+    },
+    {
+      "case": "B4_all_tie",
+      "kind": "边界",
+      "desc": "全员同分，60 人并列第 1",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "detail": "records=60(期望 60)；rank1_count=60(期望 60)；tie_groups=1(期望 1)",
+      "stderr": ""
+    },
+    {
+      "case": "B5_no_name",
+      "kind": "边界",
+      "desc": "表头缺少姓名列",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "detail": "records=60(期望 60)；has_missing_column=True(期望 True)",
+      "stderr": ""
+    },
+    {
+      "case": "B6_fullwidth",
+      "kind": "边界",
+      "desc": "前 5 行分数写成全角数字",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "detail": "records=60(期望 60)；issue_count=3(期望 3)",
+      "stderr": ""
+    },
+    {
+      "case": "E1_no_config",
+      "kind": "异常",
+      "desc": "缺少 config.json",
+      "exit": 2,
+      "expected_exit": 2,
+      "passed": true,
+      "detail": "no_output=True(期望 True)",
+      "stderr": "[ERROR] 缺少 config.json：D:\\Users\\Lenovo\\Desktop\\大三课程任务\\python课程\\Python课程大作业\\tests\\cases\\E1_no_config\\config.json"
+    },
+    {
+      "case": "E2_bad_config",
+      "kind": "异常",
+      "desc": "config.json 语法错误",
+      "exit": 2,
+      "expected_exit": 2,
+      "passed": true,
+      "detail": "no_output=True(期望 True)",
+      "stderr": "[ERROR] config.json 无法解析：Expecting ',' delimiter: line 1 column 38 (char 37)"
+    },
+    {
+      "case": "E3_no_scores",
+      "kind": "异常",
+      "desc": "缺少 scores.csv",
+      "exit": 2,
+      "expected_exit": 2,
+      "passed": true,
+      "detail": "no_output=True(期望 True)",
+      "stderr": "[ERROR] 缺少成绩表：D:\\Users\\Lenovo\\Desktop\\大三课程任务\\python课程\\Python课程大作业\\tests\\cases\\E3_no_scores\\scores.csv"
+    },
+    {
+      "case": "E4_no_id",
+      "kind": "异常",
+      "desc": "表头缺少学号列",
+      "exit": 2,
+      "expected_exit": 2,
+      "passed": true,
+      "detail": "no_output=True(期望 True)",
+      "stderr": "[ERROR] 表头缺少 学号 列，实际表头：['姓名', '性别', '语文', '数学', '英语']"
+    },
+    {
+      "case": "E5_blank_id",
+      "kind": "异常",
+      "desc": "首行学号为空",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "detail": "records=60(期望 60)；has_missing_id=True(期望 True)",
+      "stderr": ""
+    },
+    {
+      "case": "E6_out_of_range",
+      "kind": "异常",
+      "desc": "分数 120 与 -5",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "detail": "records=60(期望 60)；has_out_of_range=True(期望 True)；out_of_range_count=2(期望 2)",
+      "stderr": ""
+    },
+    {
+      "case": "E7_ragged",
+      "kind": "异常",
+      "desc": "一行少字段、一行多字段",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "detail": "records=60(期望 60)；has_extra_field=True(期望 True)",
+      "stderr": ""
+    }
+  ],
+  "baseline": [
+    {
+      "subject": "语文",
+      "baseline_valid": 59,
+      "got_valid": 59,
+      "baseline_rate": 0.525424,
+      "got_rate": 0.525424,
+      "baseline_avg": 62.4068,
+      "got_avg": 62.4068,
+      "match": true
+    },
+    {
+      "subject": "数学",
+      "baseline_valid": 59,
+      "got_valid": 59,
+      "baseline_rate": 0.559322,
+      "got_rate": 0.559322,
+      "baseline_avg": 64.0508,
+      "got_avg": 64.0508,
+      "match": true
+    },
+    {
+      "subject": "英语",
+      "baseline_valid": 60,
+      "got_valid": 60,
+      "baseline_rate": 0.666667,
+      "got_rate": 0.666667,
+      "baseline_avg": 68.4,
+      "got_avg": 68.4,
+      "match": true
+    }
+  ],
+  "hardcode": [
+    {
+      "case": "N1_public",
+      "pass_line": 59.0,
+      "rates": {
+        "语文": 0.525424,
+        "数学": 0.559322,
+        "英语": 0.666667
+      }
+    },
+    {
+      "case": "N3_pass75",
+      "pass_line": 75.0,
+      "rates": {
+        "语文": 0.288136,
+        "数学": 0.305085,
+        "英语": 0.483333
+      }
+    },
+    {
+      "case": "B1_pass0",
+      "pass_line": 0.0,
+      "rates": {
+        "语文": 1.0,
+        "数学": 1.0,
+        "英语": 1.0
+      }
+    },
+    {
+      "case": "B2_pass100",
+      "pass_line": 100.0,
+      "rates": {
+        "语文": 0.016949,
+        "数学": 0.0,
+        "英语": 0.05
+      }
+    }
+  ],
+  "summary": {
+    "total": 17,
+    "passed": 17
+  }
+}
