@@ -9,7 +9,6 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(ROOT, "..", "..", "..", "..", "Doubao", "chats")  # 占位，实际用 --src
 CASES_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cases")
 
 

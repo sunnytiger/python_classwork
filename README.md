@@ -19,7 +19,8 @@ python main.py --input data_web --output student.json --role student --sid 20230
 ## 目录
 
 ```
-main.py                 主程序（入口 / 读取 / 修复 / 存储与权限 / 统计 / 输出 六层）
+main.py                 命令行入口（argparse，调用 web_scores.run）
+web_scores/             核心实现包（六层：constants/errors/util/records/reader/stats/output/auth_checks/core）
 self_check.py           课程提供的入口契约自检
 data/data_web/          题 1 公共数据（scores.csv + config.json），可直接运行
 tests/run_cases.py      17 条边界与异常用例的执行脚本

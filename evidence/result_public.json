@@ -1,6 +1,6 @@
 {
   "task": "web_scores",
-  "generated_at": "2026-12-15T16:53:54+08:00",
+  "generated_at": "2026-12-15T17:54:00+08:00",
   "input_dir": "D:\\Users\\Lenovo\\Desktop\\大三课程任务\\python课程\\Python课程大作业\\data\\data_web",
   "role": "admin",
   "scope": "all",
@@ -736,7 +736,7 @@
     "probe": {
       "blocked": true,
       "error": "PermissionError",
-      "message": "[WinError 5] 拒绝访问。: 'D:\\\\Users\\\\Lenovo\\\\Desktop\\\\大三课程任务\\\\python课程\\\\Python课程大作业\\\\evidence\\\\.probe_1ualbvjk\\\\locked.txt.tmp' -> 'D:\\\\Users\\\\Lenovo\\\\Desktop\\\\大三课程任",
+      "message": "[WinError 5] 拒绝访问。: 'D:\\\\Users\\\\Lenovo\\\\Desktop\\\\大三课程任务\\\\python课程\\\\Python课程大作业\\\\evidence\\\\.probe_q0yxbfcs\\\\locked.txt.tmp' -> 'D:\\\\Users\\\\Lenovo\\\\Desktop\\\\大三课程任",
       "original_intact": true,
       "leftover_tmp": false,
       "note": "对只读目标写入被拒绝，原内容与目录均未被破坏"
