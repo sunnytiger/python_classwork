@@ -27,7 +27,7 @@ tests/run_cases.py      17 条边界与异常用例的执行脚本
 tests/用例表.md          用例表（含基线对比与抗硬编码结果）
 tests/case_results.json 用例执行明细
 docs/课程设计报告.docx    课程设计报告（五段 + 附录 A/B）
-docs/figures/           报告插图（分层模块图、各科及格情况）
+docs/figures/           报告插图 7 张（模块依赖图、数据流图、权限流程图、脏数据修复流程图、原子写入与探针图、用例通过率、各科及格情况）
 docs/开发日志.md         开发过程中的真实报错与修复记录
 evidence/               self_check 输出、运行输出、result.json 与导出结果留档
 ```
